@@ -1,0 +1,25 @@
+{
+  "name": "uit-lab5-hw3-realtime-chat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "UIT S3T Lab 5 Homework 3 — Multi-Room Real-Time Chat (Leak-Free Pusher, Change Streams, Firebase v10+ Guard & CSS @container Drawer)",
+  "workspaces": ["shared", "server", "client"],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "test": "npm test --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "audit:deprecations": "node scripts/deprecation-audit.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.75.0"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}
