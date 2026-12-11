@@ -21,4 +21,6 @@
 - **Verified Fix:** Added `verifyFirebaseToken` middleware (`401` on missing/invalid Bearer token) and `changeStream.on('error', reconnectChangeStream)` recovery handler.
 
 ## Part B — Implementation & Verification Failures
-*(Populated during P2–P5)*
+
+### HW3-B1 — Clean-run audit summary
+- All 5 quality gates (`tsc --noEmit` across 3 workspaces, `eslint .`, `vitest run` 7/7 including real MongoDB 8.2, Change Stream recovery, and 25-message single-WebSocket stress test, `audit:deprecations`, and `vite build`) passed on the first run with 0 errors and 0 warnings.
